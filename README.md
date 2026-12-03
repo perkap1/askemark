@@ -1,9 +1,9 @@
-# Askemark
+# Askemark · Lekeromskampen
 
-## [▶ Spill Askemark](https://perkap1.github.io/askemark/spill/)
+**[Spill Askemark](https://perkap1.github.io/askemark/spill/)**
 
-[Åpne spillsiden](https://perkap1.github.io/askemark/) for en oversikt over modusene.
+[Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-Askemark 0.4 er et taktisk 3D-strategispill. Sett opp tropper på en slagmark med 8 × 8 ruter og se kampen utspille seg. Nettversjonen har Felttoget, Ett slag, Kongens prøver, Evig vakt, Borgporten og Øvingsfeltet.
+I Askemark 0.5 møtes Plysjgjengen og Blikkgjengen på en lekematte med 8 × 8 ruter. Sett ut putevakter, ballkastere, lekebiler og fjærkanoner, og la lekene kjempe i Felttoget, Ett slag, Lekeprøvene, Evig vakt, Klosseporten eller Øvingsfeltet.
 
-Bruk mus og tastatur. Klikk på et troppskort og deretter på en ledig rute. Start kampen med **Enter**. Trykk **Tab** for å bytte butikkfane og **X** for å bytte hær i Øvingsfeltet.
+Velg et kort og klikk på en ledig rute. Trykk **Enter** for å starte kampen. Bruk **Tab** for å bytte butikkfane og **X** for å bytte side i Øvingsfeltet.

@@ -3,76 +3,76 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Spill Askemark, et taktisk 3D-strategispill med seks moduser, direkte i nettleseren.">
-  <meta name="theme-color" content="#111a16">
-  <title>Askemark – spill i nettleseren</title>
+  <meta name="description" content="Led bamser og opptrekksleker i Askemark – Lekeromskampen. Spill seks moduser direkte i nettleseren.">
+  <meta name="theme-color" content="#f7eddb">
+  <title>Askemark – Lekeromskampen</title>
   <style>
-    :root{color-scheme:dark;--bg:#111a16;--surface:#1b2820;--text:#f3e9d3;--muted:#b5c2b3;--gold:#e7c58a;--line:#405043;--serif:Georgia,serif;--sans:system-ui,sans-serif}
+    :root{color-scheme:light;--paper:#f7eddb;--ink:#33242c;--muted:#634a4e;--line:#ddc4aa;--brick:#9e3927;--mint:#4d8476;--serif:Georgia,serif;--sans:system-ui,sans-serif}
     *,*::before,*::after{box-sizing:border-box}
-    body{margin:0;background:var(--bg);color:var(--text);font:1rem/1.6 var(--sans)}
-    a{color:var(--gold)}
-    a:focus-visible{outline:3px solid #f3daa8;outline-offset:5px}
-    .wrap{width:min(1200px,calc(100% - 64px));margin-inline:auto}
-    header,footer{border-color:var(--line);border-style:solid;border-width:0}
-    header{border-bottom-width:1px}
-    footer{border-top-width:1px}
-    .bar{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-    .brand{font:1.45rem var(--serif);text-decoration:none;color:var(--text)}
-    .link{font-weight:650;text-underline-offset:.27em}
-    .hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);align-items:center;gap:clamp(32px,6vw,95px);padding-block:clamp(52px,9vw,117px)}
+    body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.6 var(--sans)}
+    a{color:var(--brick)}
+    a:focus-visible{outline:3px solid var(--brick);outline-offset:5px}
+    .wrap{width:min(1220px,calc(100% - 64px));margin-inline:auto}
+    header{border-bottom:1px solid var(--line)}
+    .bar{min-height:65px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:700 1.29rem var(--serif)}
+    .button-mark{width:23px;height:23px;border-radius:50%;background:var(--mint);box-shadow:inset 0 0 0 2px #1e564b30;background-image:radial-gradient(circle,#fff8e4 1.1px,transparent 1.8px);background-size:6px 6px;background-position:center}
+    .link{font-weight:750;text-underline-offset:.27em}
+    .hero{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);align-items:center;gap:clamp(24px,5vw,74px);padding-block:clamp(45px,7vw,100px)}
     h1,h2,h3,p,figure{margin:0}
-    h1{font:normal clamp(3.3rem,7vw,6.7rem)/1 var(--serif);letter-spacing:-.05em}
-    h2{font:normal clamp(2rem,4vw,3.3rem)/1.15 var(--serif)}
-    h3{font:normal 1.37rem/1.25 var(--serif)}
-    .lead{margin-top:1.2rem;color:var(--muted);max-width:31rem;font-size:1.1rem}
-    .play{display:inline-flex;align-items:center;gap:.85rem;margin-top:1.5rem;padding:.86rem 1.35rem;border:1px solid #f6dca6;border-radius:5px;background:var(--gold);color:#192119;text-decoration:none;font-weight:760}
-    .play:hover{background:#f7d9a0}
-    .tip{margin-top:.8rem;color:var(--muted);font-size:.9rem}
-    figure{padding:7px;border:1px solid #667462;border-radius:7px;background:var(--surface)}
-    figure img{display:block;width:100%;height:auto;border-radius:3px}
-    .modes{border-top:1px solid var(--line);padding-block:42px 72px}
-    .mode-grid{list-style:none;padding:0;margin:1.6rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:6px;overflow:hidden}
-    .mode-grid li{padding:1.15rem 1.35rem;background:var(--surface)}
-    .mode-grid p{margin-top:.4rem;color:var(--muted)}
-    footer{color:var(--muted);font-size:.92rem}
-    @media(max-width:800px){.wrap{width:min(1200px,calc(100% - 40px))}.hero{grid-template-columns:1fr;padding-block:52px}.mode-grid{grid-template-columns:repeat(2,1fr)}}
-    @media(max-width:455px){.mode-grid{grid-template-columns:1fr}}
+    h1{font:700 clamp(3.2rem,6vw,6rem)/1 var(--serif);letter-spacing:-.055em}
+    .subtitle{display:block;margin-top:.32rem;font:normal clamp(1.55rem,3.4vw,3.15rem)/1.1 var(--serif);letter-spacing:-.04em;color:var(--brick)}
+    h2{font:700 clamp(1.9rem,4vw,3.25rem)/1.15 var(--serif);letter-spacing:-.031em}
+    h3{font:700 1.25rem/1.25 var(--serif)}
+    .lead{margin-top:1.35rem;color:var(--muted);max-width:29rem;font-size:1.09rem}
+    .play{display:inline-flex;align-items:center;gap:.85rem;margin-top:1.53rem;padding:.88rem 1.35rem;border:1px solid #862b1d;border-radius:9px;background:var(--brick);color:#fff9ec;text-decoration:none;font-weight:800;box-shadow:0 3px 0 #753021}
+    .play:hover{background:#862f23}
+    .tip{margin-top:.95rem;color:var(--muted);font-size:.87rem}
+    figure{padding:7px;background:#ead7ba;border:1px solid var(--line);border-radius:13px;box-shadow:0 14px 38px #74533e25}
+    figure img{display:block;width:100%;height:auto;border-radius:7px}
+    .modes{border-top:1px solid var(--line);padding-block:39px 63px}
+    .mode-grid{list-style:none;padding:0;margin:1.5rem 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .mode-grid li{padding:1.1rem 1.25rem;background:#fff8ea;border:1px solid var(--line);border-radius:9px}
+    .mode-grid p{margin-top:.28rem;color:var(--muted)}
+    footer{border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+    @media(max-width:840px){.wrap{width:min(1220px,calc(100% - 40px))}.hero{grid-template-columns:1fr}.mode-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:500px){.mode-grid{grid-template-columns:1fr}}
   </style>
 </head>
 <body>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="./">Askemark</a>
+      <a class="brand" href="./"><span class="button-mark" aria-hidden="true"></span> Askemark</a>
       <a class="link" href="./spill/">Spill nå</a>
     </div>
   </header>
   <main class="wrap">
     <section class="hero" aria-labelledby="title">
       <div>
-        <h1 id="title">Askemark</h1>
-        <p class="lead">Velg tropper, sett opp hæren på slagmarken med 8 × 8 ruter og se hvordan oppstillingen avgjør kampen.</p>
+        <h1 id="title">Askemark <span class="subtitle">Lekeromskampen</span></h1>
+        <p class="lead">Plysjgjengen og Blikkgjengen møtes på lekematta. Sett ut putebamser, opptrekksbiler og fjærkanoner på et 8 × 8-brett, og se hva oppstillingen din får til.</p>
         <a class="play" href="./spill/">Spill Askemark <span aria-hidden="true">→</span></a>
-        <p class="tip">Spilles i nettleseren. Bruk mus og tastatur.</p>
+        <p class="tip">Spilles i nettleseren med mus og tastatur.</p>
       </div>
       <figure>
-        <img src="./bilder/slagmark.png" width="1440" height="900" alt="Fjordvaktens og Askelaugets tropper står klare på slagmarken i Askemark.">
+        <img src="./bilder/lekerommet.png" width="1440" height="900" alt="Plysjdyr og blikkleker står oppstilt på den grønne og gule lekematta i Askemark.">
       </figure>
     </section>
     <section class="modes" aria-labelledby="modes-title">
       <h2 id="modes-title">Seks spillmoduser</h2>
       <ul class="mode-grid">
-        <li><h3>Felttoget</h3><p>Slå Askelauget gjennom opptil ni runder.</p></li>
-        <li><h3>Ett slag</h3><p>Spill én kamp med likt gullbudsjett på begge sider.</p></li>
-        <li><h3>Kongens prøver</h3><p>Hold fanevokteren i live eller stans rytterangrepet.</p></li>
-        <li><h3>Evig vakt</h3><p>Overlev stadig sterkere bølger og velg belønninger.</p></li>
-        <li><h3>Borgporten</h3><p>Angrip porten eller led forsvaret.</p></li>
-        <li><h3>Øvingsfeltet</h3><p>Sett opp begge hærer og prøv ut plasseringene.</p></li>
+        <li><h3>Felttoget</h3><p>Led Plysjgjengen mot Blikkgjengen i opptil ni runder.</p></li>
+        <li><h3>Ett slag</h3><p>Spill én kamp med like mange knapper til hver side.</p></li>
+        <li><h3>Lekeprøvene</h3><p>Hold vimpelvakten på matta eller stans lekebilene.</p></li>
+        <li><h3>Evig vakt</h3><p>Stå imot stadig sterkere bølger og velg belønninger.</p></li>
+        <li><h3>Klosseporten</h3><p>Velt porten før tiden går ut, eller hold den oppe.</p></li>
+        <li><h3>Øvingsfeltet</h3><p>Sett opp begge gjengene og prøv ulike plasseringer.</p></li>
       </ul>
     </section>
   </main>
   <footer>
     <div class="wrap bar">
-      <span>Askemark 0.4</span>
+      <span>Askemark 0.5</span>
       <a href="https://github.com/perkap1/askemark">GitHub</a>
     </div>
   </footer>
