@@ -4,9 +4,11 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.6.1 møtes Mintlaget og Korallaget på en lekematte med 8 × 8 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
+I Askemark 0.7.1 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
 
 **Elo-ligaen** er en rangert kamp mot AI. Begge lag starter med 1050 moral, og kampen fortsetter til ett lag når 0. Etter en rundeseier gjør hver overlevende leke på vinnerlaget moralskade etter enhetstype og nivå. På nivå 1 gir elefanten 110 moralskade per leke, mens ballkasteren gir 19. Elo-ratingen oppdateres etter hele kampen og avgjør styrken på neste motstander. Du starter på 1000 Elo, og ratingen lagres lokalt i nettleseren.
+
+I Elo velger du én grunntropp og én spesialist. Motstanderen får andre startkort. Du kan bruke de to ekstra flankekolonnene på hver side av motstanderens halvdel. Hver runde kan du åpne én ny troppetype for 50 knapper og selge én tropp med refusjon for troppen og kjøpte nivåer. Etter første kamp beholder troppene oppstillingsruten sin.
 
 Velg **Teknologi** for å se de tre oppgraderingene til en enhetstype. De gjelder både troppene du har og de du kjøper senere. Hver tropp tjener i tillegg egne XP i kamp. Troppen trenger 35 XP for nivå 2 og 85 XP for nivå 3.
 
