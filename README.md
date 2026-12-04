@@ -4,9 +4,11 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.8.3 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
+I Askemark 0.9.0 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
 
 Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vises både på brettet og i troppskortene.
+
+**Venneduell** lar to spillere møtes i nettleseren. Velg Venneduell, opprett rom og del koden. Første spiller til to rundeseire vinner. Etter tre runder vinner spilleren med flest rundeseire, eller kampen ender uavgjort. Verten simulerer slaget for begge. Nettversjonen bruker PeerServer Cloud til oppkobling.
 
 **Elo-ligaen** er en rangert kamp mot AI. Begge lag starter med 1050 moral, og kampen fortsetter til ett lag når 0. Etter en rundeseier gjør hver overlevende leke på vinnerlaget moralskade etter enhetstype og nivå. På nivå 1 gir elefanten 110 moralskade per leke, mens ballkasteren gir 19. Elo-ratingen oppdateres etter hele kampen og avgjør styrken på neste motstander. Du starter på 1000 Elo, og ratingen lagres lokalt i nettleseren.
 
