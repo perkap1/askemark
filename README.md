@@ -4,7 +4,7 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.9.5 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
+I Askemark 0.9.6 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
 
 Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vises både på brettet og i troppskortene.
 
@@ -23,3 +23,5 @@ Såpesprederen gjør 27 skade ved direkte treff og senker fiendenes fart med 65 
 Velg **Teknologi** for å se de tre oppgraderingene til en enhetstype. De gjelder både troppene du har og de du kjøper senere. Hver tropp tjener egne XP i kamp. Nivå 2 krever 25 XP og koster rundt 45 % av troppens pris. Nivå 3 krever 60 XP og koster rundt 55 %. Nivåene gir mer helse, mer skade per treff og kortere tid mellom angrep. Hver leke har én av tre utstyrsvarianter, og utstyret får nye detaljer når troppen går opp i nivå.
 
 Velg et kort og klikk på en ledig rute. Trykk **Enter** for å starte kampen. Bruk **Tab** for å bytte butikkfane og **X** for å bytte side i Øvingsfeltet.
+
+Klikk en egen tropp under oppstillingen for å velge **Hold linjen**, **Jakt på baklinjen**, **Angrip tårnet** eller **Ingen ordre**. Hold linjen markerer en ring rundt startruta og holder troppen innenfor den. I Venneduell vises ordrene når begge er klare. Trommekatten spiller på stortromme og beskytter lekene i støtteringen.
