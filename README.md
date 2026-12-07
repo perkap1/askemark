@@ -4,7 +4,7 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.9.4 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
+I Askemark 0.9.5 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
 
 Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vises både på brettet og i troppskortene.
 
@@ -20,6 +20,6 @@ I Ett slag med 300 knapper kan hvert lag plassere én flanketropp. I Øvingsfelt
 
 Såpesprederen gjør 27 skade ved direkte treff og senker fiendenes fart med 65 % i såpesonen. Teknologien Glattere såpe øker bremsingen til 75 %.
 
-Velg **Teknologi** for å se de tre oppgraderingene til en enhetstype. De gjelder både troppene du har og de du kjøper senere. Hver tropp tjener i tillegg egne XP i kamp. Troppen trenger 35 XP for nivå 2 og 85 XP for nivå 3.
+Velg **Teknologi** for å se de tre oppgraderingene til en enhetstype. De gjelder både troppene du har og de du kjøper senere. Hver tropp tjener egne XP i kamp. Nivå 2 krever 25 XP og koster rundt 45 % av troppens pris. Nivå 3 krever 60 XP og koster rundt 55 %. Nivåene gir mer helse, mer skade per treff og kortere tid mellom angrep. Hver leke har én av tre utstyrsvarianter, og utstyret får nye detaljer når troppen går opp i nivå.
 
 Velg et kort og klikk på en ledig rute. Trykk **Enter** for å starte kampen. Bruk **Tab** for å bytte butikkfane og **X** for å bytte side i Øvingsfeltet.
