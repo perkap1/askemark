@@ -4,7 +4,7 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.9.3 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
+I Askemark 0.9.4 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
 
 Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vises både på brettet og i troppskortene.
 
@@ -14,7 +14,9 @@ Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vi
 
 I Elo velger du én grunntropp og én spesialist. Motstanderen får andre startkort. Du kan bruke de to ekstra flankekolonnene på hver side av motstanderens halvdel. Hver runde kan du åpne én ny troppetype for 50 knapper og selge én tropp med refusjon for troppen og kjøpte nivåer. Etter første kamp beholder troppene oppstillingsruten sin.
 
-Hvert lag har to klossetårn på sin midterste rad i Elo. Det er to ledige ruter fra hvert tårn til nærmeste sidekant av hovedbrettet, og fire ledige ruter mellom tårnene. Når ett faller, reduseres lagets fart og skade med 75 % i tre sekunder. Blåhvite lyn rundt troppene viser hvilke leker som er svekket. Klikk på et eget tårn før kampen for å oppgradere fra 240 til 360 eller 520 liv. Tårnene gjenoppbygges med oppgradert helse før neste runde. Under oppstillingen vender troppene seg mot nærmeste fiende, også på flankene.
+Elo, Venneduell, Felttoget, Ett slag, Lekeprøvene og Øvingsfeltet har to klossetårn per lag. Det er to ledige ruter fra hvert tårn til nærmeste sidekant av hovedbrettet, og fire ledige ruter mellom tårnene. Når ett faller, reduseres lagets fart og skade med 75 % i tre sekunder. Blåhvite lyn rundt troppene viser hvilke leker som er svekket. Klikk på et eget tårn før kampen for å oppgradere fra 240 til 360 eller 520 liv. Tårnene gjenoppbygges med oppgradert helse før neste runde. Under oppstillingen vender troppene seg mot nærmeste fiende, også på flankene.
+
+I Ett slag med 300 knapper kan hvert lag plassere én flanketropp. I Øvingsfeltet kan du justere begge lags tårnnivå gratis. I Evig vakt har forsvareren to tårn som beholder skaden mellom bølger. Etter hver tredje seier kan du reparere eller bygge opp ett tårn. I Klosseporten åpner hvert sidetårn sin flanke når det faller. Porten avgjør slaget.
 
 Såpesprederen gjør 27 skade ved direkte treff og senker fiendenes fart med 65 % i såpesonen. Teknologien Glattere såpe øker bremsingen til 75 %.
 
