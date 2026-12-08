@@ -4,7 +4,7 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.10.0 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
+I Askemark 0.10.2 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
 
 Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vises både på brettet og i troppskortene.
 
@@ -26,4 +26,4 @@ Velg et kort og klikk på en ledig rute. Trykk **Enter** for å starte kampen. B
 
 Klikk en egen tropp under oppstillingen for å velge **Hold linjen**, **Jakt på baklinjen**, **Angrip tårnet** eller **Ingen ordre**. Hold linjen markerer en ring rundt startruta og holder troppen innenfor den. I Venneduell vises ordrene når begge er klare. Trommekatten spiller på stortromme og beskytter lekene i støtteringen.
 
-I **Elo-liga** og **Ett slag** kan du kjøpe én **Klinkekuleskytter** for 150 knapper. Du betaler når tårnet plasseres. Bygninger står på samme rute fra de plasseres til de selges. De følger med mellom rundene. Et tårn som blir ødelagt i en runde, bygges opp på samme rute før neste runde. Du kan ha én bygning av hver type om gangen. Ved salg i oppstillingen får du halvparten av kjøpesummen tilbake (75 knapper for Klinkekuleskytteren). Åpne **Lekebutikken → Bygninger** ved siden av **Grunntropper** og **Spesialister**. Velg en fri rute på egen halvdel. Bruk Z/C eller knappene i tårnpanelet for å vri den. Den markerte sektoren viser hvor tårnet kan treffe. I kamp står tårnet fast og skyter på nærmeste fiendtlige leke i sektoren.
+I **Elo-liga** og **Ett slag** kan du kjøpe én **Klinkekuleskytter** for 150 knapper. Du betaler når tårnet plasseres. Bygninger står på samme rute fra de plasseres til de selges. De følger med mellom rundene. Et tårn som blir ødelagt i en runde, bygges opp på samme rute før neste runde. Du kan ha én bygning av hver type om gangen. Ved salg i oppstillingen får du halvparten av kjøpesummen tilbake (75 knapper for Klinkekuleskytteren). Åpne **Lekebutikken → Bygninger** ved siden av **Grunntropper** og **Spesialister**. Velg en fri rute på egen halvdel. Bruk Z/C eller knappene i tårnpanelet for å velge startretningen. Ringen viser rekkevidden. Klinkekuleskytteren rekker like langt som Ballkasteren med Lengre kast (3,26 ruter). Fjærkanonen rekker fortsatt lenger. I kamp står tårnet på fast rute, dreier mot fiender i alle retninger og skyter når det sikter mot målet. Klinkekulene flyr raskere.
