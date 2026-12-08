@@ -4,9 +4,9 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.10.7 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
+I Askemark 0.10.8 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene.
 
-Velg **Vintermodus** i hovedmenyen for å dekke lekematta og flankene med et tredimensjonalt snølag modellert i Blender. Hjulene til Lekebilen presser to renner i snøen, Fjærkanonen setter kantete avtrykk etter de fire meiene, og fottroppene setter spor der føttene treffer. Bevegelsen skyver snø opp langs sporene og kaster små snøklumper til siden. Hver runde starter med urørt snø.
+Velg **Vintermodus** i hovedmenyen for å dekke lekematta og flankene med snø. Blå lysstriper markerer overgangen til flankene og ytterkantene deres. Lekebilene presser to renner i snøen. Fjærkanonens fire støttepunkter lager store, firkantede avtrykk og presser snøen dypere enn de andre troppene. Bevegelse skyver snø opp langs sporene og kaster små snøklumper til siden. Hver runde starter med urørt snø.
 
 Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vises både på brettet og i troppskortene.
 
