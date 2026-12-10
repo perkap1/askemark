@@ -4,7 +4,7 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.10.12 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene. Lekematta består av pastellfargede skumbrikker med puslespillform og avrundede kanter.
+I Askemark 0.10.13 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene. Lekematta består av pastellfargede skumbrikker med puslespillform og mykt avrundede ytterhjørner.
 
 Velg **Vintermodus** i hovedmenyen for å dekke lekematta og flankene med snø. Blå lysstriper markerer overgangen til flankene og ytterkantene deres. Lekebilene presser to renner i snøen. Fjærkanonen lager ett dypt, firkantet avtrykk om gangen, med samme bredde og lengde som basen. Bevegelse skyver snø opp langs sporene og kaster små snøklumper til siden. Hver runde starter med urørt snø.
 
@@ -14,7 +14,7 @@ Tøylekene har strikkede garnmaterialer laget i Blender. Maskene og relieffet vi
 
 **Elo-ligaen** er en rangert kamp mot AI. Begge lag starter med 1050 moral, og kampen fortsetter til ett lag når 0. Etter en rundeseier gjør hver overlevende leke på vinnerlaget moralskade etter enhetstype og nivå. På nivå 1 gir elefanten 110 moralskade per leke, mens ballkasteren gir 19. Elo-ratingen oppdateres etter hele kampen og avgjør styrken på neste motstander. Du starter på 1000 Elo, og ratingen lagres lokalt i nettleseren.
 
-I Elo velger du én grunntropp og én spesialist. Motstanderen får andre startkort. Du kan bruke de to ekstra flankekolonnene på hver side av motstanderens halvdel. Hver runde kan du åpne én ny troppetype for 50 knapper og selge én tropp med refusjon for troppen og kjøpte nivåer. Etter første kamp beholder troppene oppstillingsruten sin.
+I Elo velger du én grunntropp og én spesialist. Motstanderen får andre startkort. Du kan bruke de to ekstra flankekolonnene på hver side av motstanderens halvdel. I Elo-liga og Venneduell kan du låse opp én ny troppetype gratis per runde. Kjøp av selve troppen koster som før. I Elo kan du dessuten selge én tropp per runde med refusjon for troppen og kjøpte nivåer. Etter første kamp beholder troppene oppstillingsruten sin.
 
 Elo, Venneduell, Felttoget, Ett slag, Lekeprøvene og Øvingsfeltet har to klossetårn per lag. Det er to ledige ruter fra hvert tårn til nærmeste sidekant av hovedbrettet, og fire ledige ruter mellom tårnene. Når ett faller, reduseres lagets fart og skade med 75 % i tre sekunder. Blåhvite lyn rundt troppene viser hvilke leker som er svekket. Klikk på et eget tårn før kampen for å oppgradere fra 240 til 360 eller 520 liv. Tårnene gjenoppbygges med oppgradert helse før neste runde. Under oppstillingen vender troppene seg mot nærmeste fiende, også på flankene.
 
