@@ -4,7 +4,7 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.10.11 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene. Dempede ruter og sydde kanter gir lekematta et roligere uttrykk.
+I Askemark 0.10.12 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene. Lekematta består av pastellfargede skumbrikker med puslespillform og avrundede kanter.
 
 Velg **Vintermodus** i hovedmenyen for å dekke lekematta og flankene med snø. Blå lysstriper markerer overgangen til flankene og ytterkantene deres. Lekebilene presser to renner i snøen. Fjærkanonen lager ett dypt, firkantet avtrykk om gangen, med samme bredde og lengde som basen. Bevegelse skyver snø opp langs sporene og kaster små snøklumper til siden. Hver runde starter med urørt snø.
 
