@@ -4,7 +4,7 @@
 
 [Se forsiden og spillmodusene](https://perkap1.github.io/askemark/).
 
-I Askemark 0.10.14 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene. Lekematta består av pastellfargede skumbrikker med puslespillform og avrundede overganger langs toppen og sidene på hver brikke, også rundt tappene.
+I Askemark 0.10.15 møtes Mintlaget og Korallaget på en lekematte med 10 × 10 ruter. Begge lag har de samme bamse- og robottypene. Lagfargen vises under figurene. Lekematta består av pastellfargede skumbrikker med puslespillform og avrundede overganger langs toppen og sidene på hver brikke, også rundt tappene.
 
 Velg **Vintermodus** i hovedmenyen for å dekke lekematta og flankene med snø. Blå lysstriper markerer overgangen til flankene og ytterkantene deres. Lekebilene presser to renner i snøen. Fjærkanonen lager ett dypt, firkantet avtrykk om gangen, med samme bredde og lengde som basen. Bevegelse skyver snø opp langs sporene og kaster små snøklumper til siden. Hver runde starter med urørt snø.
 
@@ -24,7 +24,7 @@ Såpesprederen gjør 27 skade ved direkte treff og senker fiendenes fart med 65 
 
 Velg **Teknologi** for å se de tre oppgraderingene til en enhetstype. De gjelder både troppene du har og de du kjøper senere. Hver tropp tjener egne XP i kamp. Nivå 2 krever 25 XP og koster rundt 45 % av troppens pris. Nivå 3 krever 60 XP og koster rundt 55 %. Nivåene gir mer helse, mer skade per treff og kortere tid mellom angrep. Hver leke har én av tre utstyrsvarianter, og utstyret får nye detaljer når troppen går opp i nivå.
 
-Velg et kort og klikk på en ledig rute. Trykk **Enter** for å starte kampen. Bruk **Tab** for å bytte butikkfane og **X** for å bytte side i Øvingsfeltet.
+Velg et troppekort og før pekeren over en ledig rute. Troppen svever over ruta. Klikk for å plassere den. Lekene retter seg opp og lander med en støvsky. Trykk **Enter** for å starte kampen. Bruk **Tab** for å bytte butikkfane og **X** for å bytte side i Øvingsfeltet.
 
 Klikk en egen tropp under oppstillingen for å velge **Hold linjen**, **Jakt på baklinjen**, **Angrip tårnet** eller **Ingen ordre**. Bare den valgte troppen viser ordren sin under oppstillingen. Hold linjen får en sydd ring rundt startruta; de to angrepsordrene får stiplede retningspiler. Hotellapen spiller på to trommer og beskytter lekene i støtteringen.
 
